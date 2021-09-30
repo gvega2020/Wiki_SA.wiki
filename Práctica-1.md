@@ -1,5 +1,3 @@
-# Práctica 1
-
 ## Videos
 
 Frecuencia = 1000Hz
