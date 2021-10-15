@@ -17,7 +17,7 @@ Para grabar este video primero tuve que importar la función sleep de la bibliot
 
 ![Led Multicolor](https://media.giphy.com/media/X5bxpfD8JEX3JNzM5B/giphy.gif "Led Multicolor") ![Led Multicolor 2](https://media.giphy.com/media/4zRbLFXxaddZEinVNZ/giphy-downsized-large.gif "Led Multicolor 2")
 
-![Led Multicolor3](https://media.giphy.com/media/00P6sLmySq126zzZA4/giphy.gif "Led Multicolor3") ![Led Multicolor4](https://media.giphy.com/media/VSYuUxKtFCUQ3kssuI/giphy.gif "Led Multicolor4")
+![Led Multicolor 3](https://media.giphy.com/media/00P6sLmySq126zzZA4/giphy.gif "Led Multicolor 3") ![Led Multicolor 4](https://media.giphy.com/media/VSYuUxKtFCUQ3kssuI/giphy.gif "Led Multicolor 4")
 
 
 
